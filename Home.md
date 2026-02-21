@@ -8,10 +8,10 @@ The CMS is available as a **desktop app** and a **web app**. Both use the same i
 
 ## Guides
 
-### [Client Guide](client-guide.md)
+### [Client Guide](https://github.com/frostdev-ops/huberlaw-docs/wiki/Client-User-Guide)
 For Glenn — covers logging in, editing website content, publishing changes, and changing your password.
 
-### [Admin Guide](admin-guide.md)
+### [Admin Guide](https://github.com/frostdev-ops/huberlaw-docs/wiki/Admin-User-Guide)
 For administrators — covers all eight tabs of the admin interface: Editor, Dashboard, Pages, Media, Theme, Settings, History, and Users. Includes a full breakdown of every section type and animation option.
 
 ---
