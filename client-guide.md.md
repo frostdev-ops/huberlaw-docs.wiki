@@ -8,7 +8,7 @@ This guide covers how to use the Huber Law website editor as a **client** user. 
 
 Open the CMS in your browser or desktop app. You'll be presented with the login screen.
 
-![Login screen](images/login.png)
+![Login screen](https://github.com/frostdev-ops/huberlaw-docs/raw/main/images/login.png)
 
 Enter your **email address** and **password**, then click **Sign In**. If you've forgotten your password, contact your administrator.
 
@@ -18,7 +18,7 @@ Enter your **email address** and **password**, then click **Sign In**. If you've
 
 After logging in you'll land directly in the editor — a split-screen view with the live website on the left and the editing panel on the right.
 
-![Client editor — full view](images/client-editor.png)
+![Client editor — full view](https://github.com/frostdev-ops/huberlaw-docs/raw/main/images/client-editor.png)
 
 ### Choosing a page to edit
 
@@ -34,7 +34,7 @@ The right panel lists all sections on the current page. Click any section name t
 
 Click into any field on the right panel and type your changes. **Changes are saved automatically** — there is no save button to click. A small toast notification appears in the bottom-right corner while a save is in progress, and disappears once saved. If something goes wrong, it will show "Error saving" in red — check your internet connection and try again.
 
-![Editing a section field](images/client-field-edit.png)
+![Editing a section field](https://github.com/frostdev-ops/huberlaw-docs/raw/main/images/client-field-edit.png)
 
 The preview on the left updates to reflect your changes as soon as each save completes.
 
@@ -62,7 +62,7 @@ Saving your changes **does not immediately update the public website.** The publ
 
 When you're ready, click the **Publish to Website** button in the top-right corner.
 
-![Publish to Website button](images/client-publish.png)
+![Publish to Website button](https://github.com/frostdev-ops/huberlaw-docs/raw/main/images/client-publish.png)
 
 Publishing triggers a full site rebuild — it takes about 5–10 seconds. The status bar at the bottom confirms when it's done. After publishing, anyone visiting huberlaw.esq will see your updated content.
 
@@ -74,7 +74,7 @@ Publishing triggers a full site rebuild — it takes about 5–10 seconds. The s
 
 Click the **Account** button in the top-right corner to open the Change Password dialog.
 
-![Account button in header](images/client-password.png)
+![Account button in header](https://github.com/frostdev-ops/huberlaw-docs/raw/main/images/client-password.png)
 
 Enter your current password, then your new password twice, and confirm. Your new password takes effect immediately.
 
